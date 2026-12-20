@@ -1,0 +1,18 @@
+# ARA 2788 — Fauna Guide · Bats (local-first static agent)
+node_modules/
+.npm/
+
+# Local walk notes and exports — never commit private group details
+*.local.json
+exports/
+backups/
+
+*.log
+.cache/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
